@@ -4,8 +4,10 @@
 The joke is the placement: Mercury retrograde is not up in the sky
 this week, it has moved into the wallet's gas fees. So the wallet
 does the classic degen loop — buys the top, sells the bottom — and
-then blames the stars for it. Again. The horoscope is a fixed
-literal, so every run writes byte-identical output.
+then blames the stars for it. The one-word kicker, "Again.", is the
+whole confession: this is not the first week it went this way.
+The horoscope is a fixed literal, so every run writes byte-identical
+output.
 """
 
 import os
